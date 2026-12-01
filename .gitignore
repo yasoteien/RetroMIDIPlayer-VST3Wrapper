@@ -1,0 +1,6 @@
+# VST3 SDK（clone して使う。リポジトリへは入れない）
+external/
+# ビルド生成物
+build/
+# 配布用の zip（scripts/release.sh が作る）
+dist/
