@@ -1,15 +1,17 @@
-# Retro MIDI Player (VST®3 Wrapper)
+# Cubase でも Retro MIDI Player で、レコンポーザっぽいステップ入力と MIMPI の WRD/SRY 再生ができます
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/steinbergmedia/vst3_doc/8bfca19d3b76a61d093951ba9297047f544caea1/artwork/VST_Compatible_Logo_Steinberg_with_TM_negative.png">
-  <img src="https://raw.githubusercontent.com/steinbergmedia/vst3_doc/8bfca19d3b76a61d093951ba9297047f544caea1/artwork/VST_Compatible_Logo_Steinberg_with_TM.png" alt="VST Compatible Logo" width="120">
-</picture>
+![Cubase でも、レコンポーザっぽく打ち込み。MIMPI の WRD・SRY も動く](docs/images/header.jpg)
 
-App Store 版「Retro MIDI Player」（macOS）に入っている音源（Audio Unit）を、VST® 3 のプラグインしか読み込まない DAW（Cubase など）から使うための、小さな橋渡しのプラグインです。
+Cubase のインストゥルメントトラックに VST® 3 プラグインとして読み込むと、App Store 版「Retro MIDI Player」（macOS）の画面がそのまま開きます。Synthesizer V のピアノロールと並べてレコンポーザっぽく打ち込めて、MIMPI の WRD・Sherry の SRY の歌詞や絵も、Cubase の再生に合わせて動きます。
+
+![Cubase の中で、Retro MIDI Player（左）と Synthesizer V Studio 2 のピアノロール（右）を並べて鳴らしているところ](docs/images/cubase_rmp_synthv.jpg)
+
+▶ 紹介動画（YouTube）: https://www.youtube.com/watch?v=8b2PafOL73M
+
+▶ 紹介記事（note）: https://note.com/yasoteien/n/n56218ff44917
 
 - **App Store 版 Retro MIDI Player が必要です。** https://apps.apple.com/app/id6800318755
-- このラッパー自体は無料です。
-- ラッパーは音を作りません。中で Retro MIDI Player の音源を呼び出して、MIDI・再生位置・テンポ・音声・画面・保存を受け渡すだけです。**単体では音が出ません。**
+- このプラグイン（ラッパー）は音を作りません。中で Retro MIDI Player の音源（Audio Unit）を呼び出して、MIDI・再生位置・テンポ・音声・画面・保存を受け渡します。**単体では音が出ません。**
 
 ## 動作を確かめた環境
 
@@ -106,3 +108,8 @@ zsh scripts/release.sh --dry-run  # 署名・公証なしの試し
 ## 問い合わせ
 
 https://sites.google.com/view/retro-midi-player
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/steinbergmedia/vst3_doc/8bfca19d3b76a61d093951ba9297047f544caea1/artwork/VST_Compatible_Logo_Steinberg_with_TM_negative.png">
+  <img src="https://raw.githubusercontent.com/steinbergmedia/vst3_doc/8bfca19d3b76a61d093951ba9297047f544caea1/artwork/VST_Compatible_Logo_Steinberg_with_TM.png" alt="VST Compatible Logo" width="120">
+</picture>
