@@ -13,6 +13,16 @@ Cubase のインストゥルメントトラックに VST® 3 プラグインと�
 - **App Store 版 Retro MIDI Player が必要です。** https://apps.apple.com/app/id6800318755
 - このプラグイン（ラッパー）は音を作りません。中で Retro MIDI Player の音源（Audio Unit）を呼び出して、MIDI・再生位置・テンポ・音声・画面・保存を受け渡します。**単体では音が出ません。**
 
+## ラッパーって何？
+
+DAW には、プラグインを読み込む「差し込み口」があります。Logic Pro や GarageBand の差し込み口は Audio Unit という形で、Retro MIDI Player はこの形で入っています。ところが Cubase の差し込み口は VST3 という別の形だけで、Audio Unit は入りません。
+
+ラッパー（wrapper、包む物）は、元のソフトを包んで、外から見た API（ソフト同士の呼び出し方の決まり）だけを相手に合わせる「層」です。今回は、プラグインの規格の違い（VST3 と Audio Unit）を吸収する役目を担っています。海外旅行のコンセントの変換プラグと同じで、Retro MIDI Player 本体は変えずに、Cubase の差し込み口に合う形にしています。
+
+![Logic Pro・GarageBand は Audio Unit で直接つながり、Cubase は VST3 ラッパーをはさんで同じ Retro MIDI Player の Audio Unit につながる図](docs/images/layers.png)
+
+Cubase から見ると、ふつうの VST3 プラグインが 1 つ入っているだけに見えます。中ではラッパーが、Cubase から来た MIDI・再生位置・テンポ・保存の合図を Retro MIDI Player へ渡し、返ってきた音と画面を Cubase へ戻しています。音を出しているのも画面を描いているのも App Store 版の Retro MIDI Player なので、Logic Pro で使う時と同じ音・同じ画面になります。
+
 ## 動作を確かめた環境
 
 | 項目 | 確かめた物 |
